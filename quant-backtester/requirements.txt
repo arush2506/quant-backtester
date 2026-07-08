@@ -1,0 +1,4 @@
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.6
+yfinance>=0.2   # optional: live data; engine falls back to bundled CSVs
